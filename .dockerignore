@@ -1,0 +1,13 @@
+# Keep local files, secrets, and build artifacts out of Docker's build context.
+.git
+.github
+node_modules
+.next
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+coverage
+.DS_Store

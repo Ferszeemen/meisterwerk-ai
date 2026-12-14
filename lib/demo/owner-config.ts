@@ -1,0 +1,15 @@
+export const EDITABLE_SETTINGS = {
+  session_hours: [1, 168],
+  seed_orders: [0, 5],
+  new_orders_per_session: [0, 100],
+  new_sessions_per_user_24h: [1, 5],
+  new_sessions_per_ip_24h: [1, 20],
+  create_order_per_user_minute: [1, 30],
+  create_order_per_ip_minute: [1, 50],
+  create_order_burst_seconds: [1, 120],
+  edit_order_per_user_minute: [1, 100],
+  upload_operations_per_user_minute: [1, 100],
+  ai_per_user_24h: [0, 100],
+  ai_per_ip_24h: [0, 100],
+  ai_global_24h: [0, 1000],
+} as const;

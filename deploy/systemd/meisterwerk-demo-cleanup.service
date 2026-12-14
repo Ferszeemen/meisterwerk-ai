@@ -1,0 +1,11 @@
+[Unit]
+Description=MeisterWerk Demo Session Storage Cleanup
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=meisterwerk
+EnvironmentFile=/etc/meisterwerk/demo-cleanup.env
+ExecStart=/usr/bin/bash /opt/meisterwerk/scripts/demo-cleanup.sh
+TimeoutStartSec=180
